@@ -1,0 +1,20 @@
+{
+  "name": "bytesparse",
+  "package": "bytesparse",
+  "version": "1.0.0",
+  "title": "مكتبة bytesparse — مكتبة bytesparse للغة APL للغة APL",
+  "description": "مكتبة bytesparse للغة APL. كلمات عربية للغة APL تلف حزمة bytesparse.",
+  "entry": "bytesparse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bytesparse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bytesparse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bytesparse"
+}
